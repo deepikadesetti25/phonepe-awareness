@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhonePe Guidance for Rural Communities</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background-color: #4a0d8f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #320863;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #4a0d8f;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .tips-list li {
+            margin: 8px 0;
+        }
+        .download-box {
+            background-color: #eee;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PhonePe Guidance for Rural Communities</h1>
+        <p>Simple, Safe & Easy Digital Payments for Everyone</p>
+    </header>
+
+    <nav>
+        <a href="#intro">Home</a>
+        <a href="#tips">Safety Tips</a>
+        <a href="#guide">Step-by-Step Guide</a>
+        <a href="#download">Downloads</a>
+    </nav>
+
+    <div class="container">
+        <section id="intro" class="section">
+            <h2>📱 About This Website</h2>
+            <p>
+                This webpage is designed to help rural communities understand and use
+                PhonePe safely. It includes simple instructions, safety tips, and
+                downloadable guides that can be used offline.
+            </p>
+        </section>
+
+        <section id="tips" class="section">
+            <h2>🔐 Important Safety Tips</h2>
+            <ul class="tips-list">
+                <li>Never share your UPI PIN with anyone.</li>
+                <li>Always install PhonePe from the official Play Store.</li>
+                <li>Do not click unknown links or messages.</li>
+                <li>Use strong passwords and lock your phone.</li>
+                <li>Check the receiver's name before sending money.</li>
+            </ul>
+        </section>
+
+        <section id="guide" class="section">
+            <h2>📘 Step-by-Step Usage Guide</h2>
+            <p><strong>1. Installing PhonePe:</strong> Go to Play Store → Search "PhonePe" → Install.</p>
+            <p><strong>2. Creating Account:</strong> Sign in using your mobile number linked to your bank.</p>
+            <p><strong>3. Linking Bank Account:</strong> PhonePe will auto-detect → Select bank → Create UPI PIN.</p>
+            <p><strong>4. Sending Money:</strong> Open PhonePe → Tap "To Contact" or "To Bank" → Enter amount → Enter UPI PIN.</p>
+            <p><strong>5. QR Code Payments:</strong> Tap "Scan" → Scan shopkeeper QR → Enter amount → Pay.</p>
+        </section>
+
+        <section id="download" class="section">
+            <h2>📥 Download Materials</h2>
+            <div class="download-box">
+                <p>Download PhonePe Awareness Flyers & Posters:</p>
+                <ul>
+                    <li><a href="#">📄 Basic PhonePe Guide (PDF)</a></li>
+                    <li><a href="#">📄 Safety Tips Poster (PDF)</a></li>
+                    <li><a href="#">📄 Step-by-Step Usage Card (PDF)</a></li>
+                </ul>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
